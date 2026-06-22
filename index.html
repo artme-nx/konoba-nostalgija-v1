@@ -349,7 +349,7 @@ const burger=document.getElementById('burger');
 burger.addEventListener('click',()=>document.querySelector('nav.main').style.cssText='display:flex;position:absolute;top:64px;right:20px;flex-direction:column;background:var(--parchment);padding:20px 26px;gap:18px;box-shadow:0 10px 30px rgba(0,0,0,.12);border-radius:3px');
 
 if(!reduce){
-  const lenis=new Lenis({duration:1.2,easing:t=>Math.min(1,1.001-Math.pow(2,-10*t)),smoothWheel:true});
+  const lenis=new Lenis({lerp:0.2, wheelMultiplier:1, smoothWheel:true, syncTouch:false});
   gsap.ticker.add(t=>lenis.raf(t*1000));
   gsap.ticker.lagSmoothing(0);
   lenis.on('scroll',ScrollTrigger.update);
