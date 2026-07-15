@@ -3,8 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Konoba Nostalgija — Šibenik · Od 1987.</title>
-<meta name="description" content="Konoba Nostalgija u srcu starog Šibenika. Tradicionalna dalmatinska kuhinja — peka, brodet, pašticada. Isti recepti, ista obitelj, od 1987.">
+<title>Konoba Nostalgija — konoba Šibenik | mali meni, stari grad</title>
+<meta name="description" content="Konoba Nostalgija, Biskupa Fosca 11 u starom gradu Šibeniku. Mediteran kakav je nekad bio, na moderan način. Mali meni, od 2 slijeda naviše po osobi. Od 2011.">
+<link rel="canonical" href="https://artme-nx.github.io/konoba-nostalgija-v1/">
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="hr_HR">
+<meta property="og:title" content="Konoba Nostalgija — konoba Šibenik | mali meni, stari grad">
+<meta property="og:description" content="Mediteran kakav je nekad bio, na moderan način. Biskupa Fosca 11, stari grad Šibenik. Od 2011.">
+<meta property="og:image" content="https://artme-nx.github.io/konoba-nostalgija-v1/img/konoba-nostalgija-terasa-vecer.webp">
+<meta property="og:url" content="https://artme-nx.github.io/konoba-nostalgija-v1/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
@@ -108,7 +117,7 @@ section{position:relative}
 .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(40px,6vw,90px)}
 .menu-item{padding:22px 0;border-bottom:1px solid var(--line)}
 .menu-item h3{font-family:var(--font-display);font-size:25px;font-weight:500;display:flex;align-items:baseline;gap:12px}
-.menu-item h3 .hr{font-size:12px;font-style:italic;color:var(--olive);font-family:var(--font-display);letter-spacing:.02em}
+.menu-item h3 .hr{font-size:17px;color:var(--olive);font-family:var(--font-display);letter-spacing:.02em;margin-left:auto;padding-left:16px;white-space:nowrap}
 .menu-item p{color:var(--stone);font-size:15px;margin-top:5px}
 .menu-note{text-align:center;margin-top:40px;font-style:italic;font-family:var(--font-display);font-size:20px;color:var(--terra)}
 
@@ -176,33 +185,110 @@ footer .fnote{font-size:12px;color:var(--stone);opacity:.7;padding-top:24px;bord
   .hero-grid img{transform:none!important}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://artme-nx.github.io/konoba-nostalgija-v1/#restaurant",
+  "name": "Konoba Nostalgija",
+  "url": "https://artme-nx.github.io/konoba-nostalgija-v1/",
+  "image": ["https://artme-nx.github.io/konoba-nostalgija-v1/img/konoba-nostalgija-terasa-vecer.webp"],
+  "telephone": "+385 22 570 023",
+  "priceRange": "€€€",
+  "servesCuisine": ["Mediteranska", "Dalmatinska"],
+  "acceptsReservations": "False",
+  "smokingAllowed": false,
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Ul. Biskupa Fosca 11",
+    "addressLocality": "Šibenik",
+    "postalCode": "22000",
+    "addressRegion": "Šibensko-kninska županija",
+    "addressCountry": "HR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 43.7341326, "longitude": 15.8919711 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "12:00", "closes": "15:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "18:00", "closes": "22:00" }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/konobanostalgija/",
+    "https://www.tripadvisor.com/Restaurant_Review-g295375-d3610822-Reviews-Konoba_Nostalgija-Sibenik_Sibenik_Knin_County_Dalmatia.html",
+    "https://nostalgija-sibenik.com/"
+  ],
+  "hasMenu": {
+    "@type": "Menu",
+    "name": "Jelovnik Konobe Nostalgija",
+    "hasMenuSection": [
+      { "@type": "MenuSection", "name": "Hladno",
+        "hasMenuItem": [
+          { "@type": "MenuItem", "name": "Sir i sirevi", "offers": { "@type": "Offer", "price": "16", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Jetrica i ukiseljena kapula", "offers": { "@type": "Offer", "price": "16", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Pašteta od slanih inćuna", "offers": { "@type": "Offer", "price": "16", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Slane sardele i poma", "offers": { "@type": "Offer", "price": "16", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Dalmatinski tartar", "offers": { "@type": "Offer", "price": "18", "priceCurrency": "EUR" } }
+        ] },
+      { "@type": "MenuSection", "name": "Toplo",
+        "hasMenuItem": [
+          { "@type": "MenuItem", "name": "Njokice i mrvice", "offers": { "@type": "Offer", "price": "19", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Panceta i pura", "offers": { "@type": "Offer", "price": "19", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Kozice i bisque", "offers": { "@type": "Offer", "price": "19", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Svinjetina i krumpir", "offers": { "@type": "Offer", "price": "21", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Brancin i blitva", "offers": { "@type": "Offer", "price": "23", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Tele i šalša", "offers": { "@type": "Offer", "price": "23", "priceCurrency": "EUR" } }
+        ] },
+      { "@type": "MenuSection", "name": "Desert",
+        "hasMenuItem": [
+          { "@type": "MenuItem", "name": "Bajadera", "offers": { "@type": "Offer", "price": "6", "priceCurrency": "EUR" } },
+          { "@type": "MenuItem", "name": "Pijane smokve", "offers": { "@type": "Offer", "price": "6", "priceCurrency": "EUR" } }
+        ] }
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Kada je Konoba Nostalgija otvorena?", "acceptedAnswer": { "@type": "Answer", "text": "Prema Google profilu konobe otvoreni smo svaki dan od 12:00 do 15:00 i od 18:00 do 22:00. Radno vrijeme se kroz sezonu može mijenjati, pa nazovite 022 570 023 ako želite biti sigurni." } },
+    { "@type": "Question", "name": "Primate li rezervacije?", "acceptedAnswer": { "@type": "Answer", "text": "Ne. Stolovi se kod nas ne rezerviraju, dolazi se i sjeda ako ima mjesta. To je jedno od pravila kuće koje stoji na ploči ispred ulaza." } },
+    { "@type": "Question", "name": "Gdje se konoba nalazi?", "acceptedAnswer": { "@type": "Answer", "text": "Na adresi Ul. Biskupa Fosca 11, 22000 Šibenik, u pješačkoj zoni starog grada. Katedrala sv. Jakova i riva su nekoliko minuta hoda." } },
+    { "@type": "Question", "name": "Gdje mogu parkirati?", "acceptedAnswer": { "@type": "Answer", "text": "Konoba je u pješačkoj zoni pa se dolazi pješice. Najbliži javni parking je Poljana, odakle se do konobe dolazi kroz stari grad." } },
+    { "@type": "Question", "name": "Koliko košta večera?", "acceptedAnswer": { "@type": "Answer", "text": "Jela na jelovniku kreću se od 16 do 23 eura, deserti su 6 eura. Google navodi orijentaciju više od 50 eura po osobi. Služimo od dva slijeda naviše po osobi." } },
+    { "@type": "Question", "name": "Imate li vegetarijanska jela i jela bez glutena?", "acceptedAnswer": { "@type": "Answer", "text": "Da. Vegetarijanska jela i jela bez glutena označena su na jelovniku, primjerice njokice i mrvice ili panceta i pura. Informacije o alergenima dobivate kod osoblja." } },
+    { "@type": "Question", "name": "Može li se kod vas pušiti?", "acceptedAnswer": { "@type": "Answer", "text": "Ne. Konoba je nepušačka, i unutra i na terasi. Toalet je namijenjen samo gostima konobe." } },
+    { "@type": "Question", "name": "Kakva je hrana kod vas?", "acceptedAnswer": { "@type": "Answer", "text": "Mediteranska i dalmatinska, složena na moderan način. Jelovnik je malen, jedanaest jela i dva deserta, i mijenja se sezonski." } }
+  ]
+}
+</script>
 </head>
 <body>
 <header id="hdr">
   <a href="#" class="logo">Konoba <span>Nostalgija</span></a>
   <nav class="main">
-    <a href="#prica">Naša priča</a>
-    <a href="#meni">Meni</a>
-    <a href="#nasljede">Naslijeđe</a>
+    <a href="#prica">Konoba</a>
+    <a href="#meni">Jelovnik</a>
+    <a href="#kuca">Pravila kuće</a>
     <a href="#galerija">Galerija</a>
     <a href="#kontakt">Kontakt</a>
   </nav>
-  <a href="tel:+38522570023" class="btn-res">Rezerviraj stol</a>
+  <a href="tel:+38522570023" class="btn-res">022 570 023</a>
   <button class="burger" id="burger" aria-label="Izbornik"><span></span><span></span><span></span></button>
 </header>
 
 <!-- HERO -->
 <section class="hero">
   <div class="hero-grid">
-    <div class="cell"><img src="https://images.unsplash.com/photo-1533777324565-a040eb52facd?auto=format&fit=crop&w=1100&q=80" alt="Stari kamen Šibenika"></div>
-    <div class="cell"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" alt="Peka ispod čripnje"></div>
-    <div class="cell"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80" alt="Riba s roštilja"></div>
+    <div class="cell"><img src="img/konoba-nostalgija-terasa-vecer.webp" width="800" height="1200" alt="Terasa Konobe Nostalgija pod tendom sa svjetlećim natpisom u starom gradu Šibeniku u sumrak"></div>
+    <div class="cell"><img src="img/konoba-nostalgija-crni-rizot.webp" width="1200" height="1200" alt="Crni rižot posložen na bijelom tanjuru s klicama cikle"></div>
+    <div class="cell"><img src="img/konoba-nostalgija-terasa-dan.webp" width="800" height="1200" alt="Stolovi i kovane stolice na terasi Konobe Nostalgija danju, uz jasmin u cvatu"></div>
   </div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    <span class="eyebrow">Šibenik · Stari grad · Od 1987.</span>
-    <h1>Okus koji <em>pamti</em></h1>
-    <p class="hero-pull">Od 1987. Isti recepti, ista obitelj, isti miris dima koji se diže iznad starog kamena. Ovdje vrijeme stoji — a stol vas čeka.</p>
+    <span class="eyebrow">Šibenik · Biskupa Fosca 11 · Od 2011.</span>
+    <h1>U čast <em>težaku i ribaru</em></h1>
+    <p class="hero-pull">Mediteran kakav je nekad bio, na moderan način. Mali jelovnik, jedanaest jela i dva deserta. Služimo od dva slijeda naviše po osobi.</p>
   </div>
   <div class="scroll-ind">Otkrijte</div>
 </section>
@@ -217,19 +303,19 @@ footer .fnote{font-size:12px;color:var(--stone);opacity:.7;padding-top:24px;bord
 
 <!-- MANIFEST -->
 <section class="pad manifest reveal">
-  <p>Riba iz našega mora. Maslinovo ulje s naših brda. <em>Sve ostalo — sjećanje.</em> Kuhamo onako kako se kuhalo u bakinoj kužini: polako, s ljubavlju i bez žurbe.</p>
+  <p>Mediteran je ondje gdje su sunce, more i masline. <em>Ali Mediteran može biti i na vašem stolu.</em> Nostalgija nudi okus Mediterana kakav je nekad bio, samo na moderan način.</p>
 </section>
 
 <!-- STORY -->
 <section class="pad wrap reveal" id="prica">
   <div class="story">
-    <div class="story-img"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Vintage interijer konobe"></div>
+    <div class="story-img"><img src="img/konoba-nostalgija-terasa-dan.webp" width="800" height="1200" alt="Terasa Konobe Nostalgija danju: drvene stolice s bijelim jastucima pod tendom, kamena kaldrma"></div>
     <div>
-      <span class="eyebrow">Naša priča</span>
-      <h2>Tri generacije <em>za istim ognjištem</em></h2>
-      <p>Konoba <strong>Nostalgija</strong> otvorila je vrata davne 1987. godine u uskoj kamenoj uličici šibenskog starog grada. Ono što je započelo kao mali obiteljski stol uz more, izraslo je u jedno od najomiljenijih okupljališta grada.</p>
-      <p>Recepti se ovdje ne mijenjaju — prenose se. Brodet koji je kuhala nona, pašticada koja se krčka od ranog jutra, peka koju otkrivamo tek kad gost sjedne. <strong>Ista ruka, isti okus, ista priča.</strong></p>
-      <p>Više od <strong>1659 gostiju</strong> ostavilo je svoju riječ — a ocjena od <strong>4,7</strong> nije nagrada nego obećanje koje svakoga dana iznova ispunjavamo.</p>
+      <span class="eyebrow">Konoba</span>
+      <h2>Mala kuhinja u <em>starom gradu</em></h2>
+      <p>Konoba <strong>Nostalgija</strong> radi od <strong>2011.</strong> na adresi Biskupa Fosca 11, u starom gradu Šibenika. Natpis nad ulazom stoji kao posveta: u čast težaku i ribaru.</p>
+      <p>Jelovnik je namjerno malen: jedanaest jela i dva deserta. Klasične dalmatinske namirnice, jetrica i kapula, panceta i pura, inćuni, brancin, tele i šalša, dolaze na tanjur složene na moderan način.</p>
+      <p>Na Googleu je ocjena <strong>4,6</strong> iz <strong>1.222 recenzije</strong>. Cijena je, prema Googleovim podacima, <strong>više od 50 € po osobi</strong>.</p>
     </div>
   </div>
 </section>
@@ -237,24 +323,37 @@ footer .fnote{font-size:12px;color:var(--stone);opacity:.7;padding-top:24px;bord
 <!-- MENU -->
 <section class="pad wrap reveal" id="meni">
   <div class="menu-head">
-    <span class="eyebrow">Iz naše kužine</span>
-    <h2>Tradicionalni dalmatinski meni</h2>
+    <span class="eyebrow">Jelovnik</span>
+    <h2>Služimo od dva slijeda naviše</h2>
   </div>
   <div class="menu-grid">
     <div>
-      <div class="menu-item"><h3>Peka pod čripnjom <span class="hr">— ispod peke</span></h3><p>Hobotnica ili janjetina, krumpir i domaće povrće, sporo pečeni pod žeravom. Naručuje se unaprijed — vrijedi čekanja.</p></div>
-      <div class="menu-item"><h3>Brodet od šibenske ribe</h3><p>Gusti riblji gulaš s nekoliko vrsta ribe, na crveno, uz palentu. Recept stariji od same konobe.</p></div>
-      <div class="menu-item"><h3>Pašticada s njokima</h3><p>Goveđi but mariniran u domaćem prošeku i začinima, krčkan satima, poslužen s ručno valjanim njokima.</p></div>
-      <div class="menu-item"><h3>Crni rižot</h3><p>Rižoto od sipe i njezina crnila, s kapljom maslinova ulja s naših brda.</p></div>
+      <div class="menu-item"><h3>Sir i sirevi <span class="hr">16 €</span></h3><p>cheese and cheeses · vegetarijansko</p></div>
+      <div class="menu-item"><h3>Jetrica i ukiseljena kapula <span class="hr">16 €</span></h3><p>liver and pickled onions · bez glutena</p></div>
+      <div class="menu-item"><h3>Pašteta od slanih inćuna <span class="hr">16 €</span></h3><p>salted anchovy pate</p></div>
+      <div class="menu-item"><h3>Slane sardele i poma <span class="hr">16 €</span></h3><p>salty sardines and tomato · bez glutena</p></div>
+      <div class="menu-item"><h3>Dalmatinski tartar <span class="hr">18 €</span></h3><p>dalmatian tartare</p></div>
+      <div class="menu-item"><h3>Kruh <span class="hr">3 €</span></h3><p>bread</p></div>
     </div>
     <div>
-      <div class="menu-item"><h3>Riba s gradela <span class="hr">— s roštilja</span></h3><p>Dnevni ulov pečen na žaru, samo sol, ulje i ružmarin. Ono što more dade toga dana.</p></div>
-      <div class="menu-item"><h3>Škampi na buzaru</h3><p>Jadranski škampi u umaku od bijeloga vina, češnjaka i peršina. Jede se rukama, kako i treba.</p></div>
-      <div class="menu-item"><h3>Pršut i paški sir</h3><p>Domaći dalmatinski pršut sušen na buri i zreli ovčji sir — pozdrav prije svega ostaloga.</p></div>
-      <div class="menu-item"><h3>Rožata</h3><p>Tradicionalni dalmatinski desert s karamelom i mirisom rožulina, po nonin recept.</p></div>
+      <div class="menu-item"><h3>Njokice i mrvice <span class="hr">19 €</span></h3><p>gnocchi and crumbs · vegetarijansko</p></div>
+      <div class="menu-item"><h3>Panceta i pura <span class="hr">19 €</span></h3><p>bacon and polenta · bez glutena</p></div>
+      <div class="menu-item"><h3>Kozice i bisque <span class="hr">19 €</span></h3><p>prawns and bisque</p></div>
+      <div class="menu-item"><h3>Svinjetina i krumpir <span class="hr">21 €</span></h3><p>pork and potatoes · bez glutena</p></div>
+      <div class="menu-item"><h3>Brancin i blitva <span class="hr">23 €</span></h3><p>sea bass and chard · bez glutena</p></div>
+      <div class="menu-item"><h3>Tele i šalša <span class="hr">23 €</span></h3><p>veal and tomato sauce · bez glutena</p></div>
     </div>
   </div>
-  <p class="menu-note">Sezonski meni — ono što priroda dade, to i kuhamo.</p>
+  <div class="menu-grid" style="margin-top:26px">
+    <div>
+      <div class="menu-item"><h3>Bajadera <span class="hr">6 €</span></h3><p>hrvatski desert</p></div>
+    </div>
+    <div>
+      <div class="menu-item"><h3>Pijane smokve <span class="hr">6 €</span></h3><p>drunken figs · desert kuće</p></div>
+    </div>
+  </div>
+  <!-- TODO[klijent]: potvrditi aktualne cijene i sastav jelovnika prije objave (izvor: fotografirani jelovnik s Google profila + cjenik.info). -->
+  <p class="menu-note">Jelovnik se mijenja sezonski. Informacije o alergenima dobivate kod osoblja.</p>
 </section>
 
 <div class="divider" aria-hidden="true">
@@ -265,19 +364,18 @@ footer .fnote{font-size:12px;color:var(--stone);opacity:.7;padding-top:24px;bord
   </svg>
 </div>
 
-<!-- TIMELINE -->
-<section class="pad timeline-sec reveal" id="nasljede">
+<!-- PRAVILA KUĆE -->
+<section class="pad timeline-sec reveal" id="kuca">
   <div class="wrap">
     <div class="tl-head">
-      <span class="eyebrow">Naslijeđe</span>
-      <h2>Tragovi vremena</h2>
+      <span class="eyebrow">Pravila kuće</span>
+      <h2>Ono što treba znati</h2>
     </div>
     <div class="tl">
-      <div class="tl-row reveal"><div class="tl-year">1987.</div><div class="tl-body"><h3>Prvi stol</h3><p>Obitelj otvara malu konobu u kamenoj uličici starog Šibenika. Šest stolova i jedno ognjište.</p></div></div>
-      <div class="tl-row reveal"><div class="tl-year">1995.</div><div class="tl-body"><h3>Brodet postaje legenda</h3><p>Glas o noninu brodetu širi se gradom; konoba postaje okupljalište ribara i mještana.</p></div></div>
-      <div class="tl-row reveal"><div class="tl-year">2004.</div><div class="tl-body"><h3>Druga generacija</h3><p>Djeca preuzimaju kuhinju — uz isti zavjet: ništa se ne mijenja, sve se prenosi.</p></div></div>
-      <div class="tl-row reveal"><div class="tl-year">2016.</div><div class="tl-body"><h3>Terasa pod zvijezdama</h3><p>Otvara se kamena terasa; ljetne večeri uz klapsku pjesmu postaju zaštitni znak.</p></div></div>
-      <div class="tl-row reveal"><div class="tl-year">Danas</div><div class="tl-body"><h3>1659 gostiju i jedno obećanje</h3><p>Ocjena 4,7 i tri generacije za istim ognjištem. Priča se nastavlja — za vašim stolom.</p></div></div>
+      <div class="tl-row reveal"><div class="tl-year">01</div><div class="tl-body"><h3>Od dva slijeda naviše</h3><p>Služimo od dva slijeda naviše po osobi. Jelovnik je malen i zamišljen tako da se slaže, a ne da se bira jedno jelo.</p></div></div>
+      <div class="tl-row reveal"><div class="tl-year">02</div><div class="tl-body"><h3>Ne primamo rezervacije</h3><p>Stolovi se ne rezerviraju. Dođite i sjednite ako ima mjesta. Za pitanja smo na telefonu 022 570 023.</p></div></div>
+      <div class="tl-row reveal"><div class="tl-year">03</div><div class="tl-body"><h3>Ne puši se</h3><p>Konoba je nepušačka, i unutra i na terasi. Toalet je samo za goste.</p></div></div>
+      <div class="tl-row reveal"><div class="tl-year">04</div><div class="tl-body"><h3>Vegetarijanski i bez glutena</h3><p>Vegetarijanska jela i jela bez glutena označena su na jelovniku. Informacije o alergenima dobivate kod osoblja.</p></div></div>
     </div>
   </div>
 </section>
@@ -286,15 +384,15 @@ footer .fnote{font-size:12px;color:var(--stone);opacity:.7;padding-top:24px;bord
 <section class="pad wrap reveal" id="galerija">
   <div class="gal-head">
     <span class="eyebrow">Galerija</span>
-    <h2>Trenuci u sepiji</h2>
+    <h2>S naših tanjura</h2>
   </div>
   <div class="gallery">
-    <figure class="tall"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" alt="Peka"><figcaption>dim · žerava · čekanje</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=700&q=80" alt="Riba s roštilja"><figcaption>more · sol · ružmarin</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1533777324565-a040eb52facd?auto=format&fit=crop&w=700&q=80" alt="Kamene uličice"><figcaption>stari kamen · sjena</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=80" alt="Interijer konobe"><figcaption>drvo · svjetlo svijeće</figcaption></figure>
-    <figure class="tall"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80" alt="Maslinovo ulje"><figcaption>maslina · ulje · zemlja</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80" alt="Dalmatinski stol"><figcaption>stol · obitelj · vino</figcaption></figure>
+    <figure class="tall"><img src="img/konoba-nostalgija-terasa-vecer.webp" width="800" height="1200" alt="Ulaz i terasa Konobe Nostalgija u starom gradu Šibeniku navečer, natpis nad tendom"><figcaption>Biskupa Fosca 11 · sumrak</figcaption></figure>
+    <figure><img src="img/konoba-nostalgija-njokice.webp" width="1200" height="900" alt="Njokice u umaku od rajčice s komadima teletine, posuto svježim začinskim biljem"><figcaption>njokice i mrvice</figcaption></figure>
+    <figure><img src="img/konoba-nostalgija-sardele.webp" width="1200" height="900" alt="Marinirane sardele s limunom, crvenim lukom i maslinovim uljem na bijelom tanjuru"><figcaption>slane sardele i poma</figcaption></figure>
+    <figure><img src="img/konoba-nostalgija-riba-povrce.webp" width="1200" height="903" alt="Bijela riba s motarom i tikvicama složena na tanjuru"><figcaption>brancin i blitva</figcaption></figure>
+    <figure class="tall"><img src="img/konoba-nostalgija-meso-batat.webp" width="1200" height="1027" alt="Medaljon svinjetine s pancetom na pireu od batata, s gljivama i kaduljom"><figcaption>panceta · batat · kadulja</figcaption></figure>
+    <figure><img src="img/konoba-nostalgija-cokoladni-tart.webp" width="1200" height="900" alt="Čokoladni desert s metvicom na tamnom tanjuru"><figcaption>bajadera</figcaption></figure>
   </div>
 </section>
 
@@ -306,21 +404,48 @@ footer .fnote{font-size:12px;color:var(--stone);opacity:.7;padding-top:24px;bord
       <h2>U srcu <em>starog Šibenika</em></h2>
       <div class="loc-block">
         <div class="lbl">Adresa</div>
-        <p>Stari grad, Šibenik<br>Šibensko-kninska županija, Hrvatska</p>
+        <p>Ul. Biskupa Fosca 11<br>22000 Šibenik, Hrvatska</p>
       </div>
       <div class="loc-block">
-        <div class="lbl">Rezervacije</div>
-        <p><a href="tel:+38522570023">+385 22 570 023</a><br><a href="mailto:nostalgija.sibenik@hotmail.com">nostalgija.sibenik@hotmail.com</a></p>
+        <div class="lbl">Telefon</div>
+        <p><a href="tel:+38522570023">+385 22 570 023</a><br>Ne primamo rezervacije.</p>
       </div>
       <div class="loc-block">
         <div class="lbl">Radno vrijeme</div>
-        <div class="hours-row"><span>Ponedjeljak – Petak</span><span>12:00 – 23:00</span></div>
-        <div class="hours-row"><span>Subota – Nedjelja</span><span>12:00 – 24:00</span></div>
+        <div class="hours-row"><span>Svaki dan</span><span>12:00 – 15:00</span></div>
+        <div class="hours-row"><span>Svaki dan</span><span>18:00 – 22:00</span></div>
+        <!-- TODO[klijent]: potvrditi radno vrijeme i radi li se nedjeljom. Google profil (ažuriran 11 tjedana prije 15.07.2026.) navodi 12–15 i 18–22 svaki dan; ploča ispred lokala na fotografiji navodi 18–22 i "NEDJELJA ZATVORENO". -->
       </div>
-      <a href="tel:+38522570023" class="btn-res" style="display:inline-block;margin-top:14px">Rezerviraj stol</a>
+      <div class="loc-block">
+        <div class="lbl">Kako do nas</div>
+        <p>Stari grad Šibenika, pješačka zona. Katedrala sv. Jakova i riva su nekoliko minuta hoda. Najbliži javni parking je Poljana.</p>
+      </div>
+      <a href="tel:+38522570023" class="btn-res" style="display:inline-block;margin-top:14px">Nazovite 022 570 023</a>
     </div>
     <div class="map-wrap">
-      <iframe src="https://maps.google.com/maps?q=Konoba+Nostalgija+Sibenik&output=embed" loading="lazy" title="Karta — Konoba Nostalgija Šibenik"></iframe>
+      <iframe src="https://maps.google.com/maps?q=Konoba+Nostalgija,+Ul.+Biskupa+Fosca+11,+22000+%C5%A0ibenik&output=embed" loading="lazy" title="Karta: Konoba Nostalgija, Biskupa Fosca 11, Šibenik"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="pad wrap reveal" id="faq">
+  <div class="menu-head">
+    <span class="eyebrow">Česta pitanja</span>
+    <h2>Prije nego dođete</h2>
+  </div>
+  <div class="menu-grid">
+    <div>
+      <div class="menu-item"><h3>Kada je Konoba Nostalgija otvorena?</h3><p>Prema Google profilu konobe otvoreni smo svaki dan od 12:00 do 15:00 i od 18:00 do 22:00. Radno vrijeme se kroz sezonu može mijenjati, pa nazovite 022 570 023 ako želite biti sigurni.</p></div>
+      <div class="menu-item"><h3>Primate li rezervacije?</h3><p>Ne. Stolovi se kod nas ne rezerviraju, dolazi se i sjeda ako ima mjesta. To je jedno od pravila kuće koje stoji na ploči ispred ulaza.</p></div>
+      <div class="menu-item"><h3>Gdje se konoba nalazi?</h3><p>Na adresi Ul. Biskupa Fosca 11, 22000 Šibenik, u pješačkoj zoni starog grada. Katedrala sv. Jakova i riva su nekoliko minuta hoda.</p></div>
+      <div class="menu-item"><h3>Gdje mogu parkirati?</h3><p>Konoba je u pješačkoj zoni pa se dolazi pješice. Najbliži javni parking je Poljana, odakle se do konobe dolazi kroz stari grad.</p></div>
+    </div>
+    <div>
+      <div class="menu-item"><h3>Koliko košta večera?</h3><p>Jela na jelovniku kreću se od 16 do 23 €, deserti su 6 €. Google navodi orijentaciju više od 50 € po osobi. Služimo od dva slijeda naviše po osobi.</p></div>
+      <div class="menu-item"><h3>Imate li vegetarijanska jela i jela bez glutena?</h3><p>Da. Vegetarijanska jela i jela bez glutena označena su na jelovniku, primjerice njokice i mrvice ili panceta i pura. Informacije o alergenima dobivate kod osoblja.</p></div>
+      <div class="menu-item"><h3>Može li se kod vas pušiti?</h3><p>Ne. Konoba je nepušačka, i unutra i na terasi. Toalet je namijenjen samo gostima konobe.</p></div>
+      <div class="menu-item"><h3>Kakva je hrana kod vas?</h3><p>Mediteranska i dalmatinska, složena na moderan način. Jelovnik je malen, jedanaest jela i dva deserta, i mijenja se sezonski.</p></div>
     </div>
   </div>
 </section>
@@ -328,13 +453,13 @@ footer .fnote{font-size:12px;color:var(--stone);opacity:.7;padding-top:24px;bord
 <!-- FOOTER -->
 <footer>
   <a href="#" class="logo">Konoba <span>Nostalgija</span></a>
-  <div class="tag">Okus koji pamti. Od 1987.</div>
+  <div class="tag">U čast težaku i ribaru. Od 2011.</div>
   <div class="fcontact">
     <a href="tel:+38522570023">+385 22 570 023</a>
-    <a href="mailto:nostalgija.sibenik@hotmail.com">nostalgija.sibenik@hotmail.com</a>
-    <span>Stari grad, Šibenik</span>
+    <span>Ul. Biskupa Fosca 11, 22000 Šibenik</span>
+    <span>Svaki dan 12:00–15:00 i 18:00–22:00</span>
   </div>
-  <div class="fnote">© 1987–2026 Konoba Nostalgija, Šibenik · Tradicionalna dalmatinska kuhinja · Sva prava pridržana.</div>
+  <div class="fnote">Obrt za ugostiteljstvo „NOSTALGIJA“ · Ul. Biskupa Fosca 11, 22000 Šibenik · OIB: 23320601712 · © 2026.</div>
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
